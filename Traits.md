@@ -34,7 +34,11 @@ Caption : Directory for a icon.
 
 =
 
+==================================
+
 ### Setting the actual properties.
+
+==================================
 
 =
 
